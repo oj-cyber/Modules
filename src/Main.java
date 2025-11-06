@@ -6,7 +6,7 @@ public class Main {
         new liabilities("Accounts Payable",200000).ShowInfo();
         System.out.println();
         System.out.println("====Profits=====");
-       new Profits("cash inflows",47897).ShowInfo();
+       new Profits("grants",47897).ShowInfo();
         System.out.println();
         System.out.println("===Customers====");
         new Customers("Kalamazi Nicholas","Nicholax0025@gmail.com","0787853709","Kasanga").DisplayInfo();
