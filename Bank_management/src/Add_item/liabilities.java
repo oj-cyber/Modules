@@ -14,7 +14,7 @@ public class liabilities {
     public void ShowInfo(){
         System.out.println("Particular:"+" "+Particular);
 
-        System.out.println("Amount:"+" "+Amount);
+        System.out.println("Amount:"+" "+"UGX"+Amount);
     }
 
 }
