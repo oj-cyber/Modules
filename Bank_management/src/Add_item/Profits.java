@@ -2,16 +2,16 @@ package Add_item;
 
 public class Profits {
     private String source;
-    private double price;
+    private double Amount;
 
-    public Profits(String source, double price) {
+    public Profits(String source, double amount) {
         this.source = source;
-        this.price = price;
+        this.Amount = amount;
     }
 
 
     public void ShowInfo(){
-        System.out.println("Name:"+" "+source);
-        System.out.println("Price:"+" "+price);
+        System.out.println("Source:"+" "+source);
+        System.out.println("Amount:"+" "+"UGX"+Amount);
     }
 }
